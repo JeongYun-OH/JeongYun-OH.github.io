@@ -1,7 +1,7 @@
 ---
 title: "SQL 문제풀이 #3 - SELECT,JOIN,LIKE,CASE WHEN"
 date: 2026-11-20
-categories: [Data,SQL,SQL 문제풀이]
+categories: [Data,SQL 문제풀이]
 tags: [SQL, 프로그래머스]
 ---
 
