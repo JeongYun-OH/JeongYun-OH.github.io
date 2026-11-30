@@ -1,7 +1,7 @@
 ---
 title: "SQL 문제풀이 #8 - JOIN, GROUP BY"
 date: 2026-11-28
-categories: [SQL 문제풀이]
+categories: [Data,SQL,SQL 문제풀이]
 tags: [SQL, 프로그래머스]
 ---
 
