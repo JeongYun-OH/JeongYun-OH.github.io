@@ -3,27 +3,8 @@ title: GA4 데이터 빅쿼리에서 분석하기 (UNNEST 활용) - 연동부터
 description: GA4 데이터를 빅쿼리에서 분석하는 방법을 단계별로 설명합니다. BigQuery 연동 설정, UNNEST로 중첩 구조 풀기,
   실전 쿼리 템플릿 4가지, CSV·구글 시트 내보내기까지 한 흐름으로 정리했습니다.
 date: 2026-05-08
-categories:
-- 데이터 분석
-- 마케팅
-tags:
-- 빅쿼리
-- GA4
-- UNNEST
-- SQL
-- 데이터분석
-- 구글애널리틱스
-- 마케터
-keywords:
-- 빅쿼리 GA4 분석
-- GA4 빅쿼리 연동
-- 빅쿼리 unnest
-- GA4 raw 데이터 추출
-- 빅쿼리 nested 데이터
-- GA4 빅쿼리 SQL
-- 빅쿼리 GA4 쿼리
-- GA4 이벤트 파라미터
-layout: post
+categories: [Data, 빅쿼리]
+tags: [ga4, bigquery, sql, unnest]
 slug: ga4-빅쿼리-분석-unnest-하나면-풀린다-연동부터-csv-추출까지
 ---
 
